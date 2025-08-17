@@ -15,13 +15,13 @@ The Arduino code is in the folder `cotl_crown_code/`. It contains the code `cotl
 
 The eye is randomly procedurally animated. All timing is given in milliseconds.
 #### Normal State
-- When the eye is ready to move, it will randomly choose a coordinate destination
-- The eye movement is smoothed by the factor `smoothing`
-- After reaching its destination, the eye will wait a `rest_time` before choosing its next destination
-- While the eye is moving, the eyelid will blink every `blink_dutycycle_short` for a duration of `blink duration`
+- When the pupil is ready to move, it will randomly choose a coordinate destination
+- The pupil movement is smoothed by the factor `smoothing`
+- After reaching its destination, the pupil will wait a `rest_time` before choosing its next destination
+- While the pupil is moving, the eyelid will blink every `blink_dutycycle_short` for a duration of `blink duration`
 - However, if the chosen coordinate destination is within `center_threshold` pixels of the center of the screen, the eye will enter the "center state"
 #### Center State
-- In the "center state", the eye will stay in the center of the screen and blink after `blink_dutycycle_long`
+- In the "center state", the pupil will stay in the center of the screen and the eyelid will blink after `blink_dutycycle_long`
 - It after blinking once, the eye will attempt to return to "normal state" by choosing a random coordinate destination
 - If the chosen coordinate is still within the `center_threshold`, the eye will stay in "center state" and wait until the next blink to attempt to return again
 
