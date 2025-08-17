@@ -1,5 +1,7 @@
 # Cult of the Lamb Crown
-Arduino code for the little screen in my prop replica of the [Red Crown](https://cult-of-the-lamb.fandom.com/wiki/Red_Crown) from [Cult of the Lamb](https://www.cultofthelamb.com/). See more details on my [blog post](https://sskki.fyi/archives/444).
+Arduino code for the little screen in my prop replica of the [Red Crown](https://cult-of-the-lamb.fandom.com/wiki/Red_Crown) from [Cult of the Lamb](https://www.cultofthelamb.com/). It is written to run on the [ESP32CYD](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display). See more details on my [blog post](https://sskki.fyi/archives/444).
+
+![](https://github.com/Sskki-exe/Cult_of_the_Lamb_Crown/blob/main/readme_images/RedCrown.gif)
 
 ## Requirements
 ### Arduino Libraries
@@ -28,4 +30,7 @@ I found that this pattern of movement was the most compelling as viewers may que
 ## Creating the Art Assets
 The images used in this program was made using Asesprite. The Asesprite file `cotl_eye_animation.aseprite` is included inside the `art_assets/` folder along with the exported `.png` files.
 
-These were converted into `.h` files which Arduino can read using the [lvgl Image Converter](https://lvgl.io/tools/imageconverter) to convert `.png` to `.c` and then a custom Python script `cFile_to_hFile_converter.py` to convert from `.c` to `.h`. The Python script does not have any dependencies; just input the filepath to the `.c` file you want to convert and it will output a `.h` file inside an `output/` folder.
+![](https://github.com/Sskki-exe/Cult_of_the_Lamb_Crown/blob/main/readme_images/RedCrownAsesprite.png)
+
+These were converted into `.h` files which Arduino can read using the [lvgl Image Converter](https://lvgl.io/tools/imageconverter) to convert `.png` to `.c` (use RGB565) and then a custom Python script `cFile_to_hFile_converter.py` to convert from `.c` to `.h`. The Python script does not have any dependencies; just input the filepath to the `.c` file you want to convert and it will output a `.h` file inside an `output/` folder.
+![](https://github.com/Sskki-exe/Cult_of_the_Lamb_Crown/blob/main/readme_images/imageconverter.png)
